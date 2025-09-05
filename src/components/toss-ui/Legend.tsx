@@ -28,9 +28,9 @@ export function Legend({ icon, top, title, description, size = 'md', className }
         {description
           ? (
               <p
-                className={cn(`
-                  text-base leading-tight font-medium text-neutral-600
-                `, size === 'lg' && `font-semibold`)}
+                className={cn(`text-base font-medium text-neutral-600`, size === 'lg' && `
+                  font-semibold
+                `)}
               >
                 {convertNewlineToJSX(description)}
               </p>

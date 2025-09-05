@@ -40,7 +40,7 @@ export function StartYearStep({ onNext }: StartYearStepProps) {
       )}
     >
       <main className="p-5">
-        <Legend icon="👷" title="언제 일을 시작하셨나요?" />
+        <Legend icon="👷" className="mt-10" title="언제 일을 시작하셨나요?" />
         <form
           id="salary-calc-startdate"
           className="mt-10"
@@ -49,7 +49,7 @@ export function StartYearStep({ onNext }: StartYearStepProps) {
         >
           <div className="flex flex-row items-center gap-3">
             <Input
-              className="text-lg"
+              className="text-right text-lg"
               {...register('startYear', {
                 required: '시작 연도를 입력해주세요',
                 valueAsNumber: true,
